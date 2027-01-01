@@ -1,0 +1,37 @@
+{
+  "id": "dnd-session-vote",
+  "title": "D&D Session Vote",
+  "description": "Голосования во время сессии: для всех игроков или для одного. Голоса скрыты, результаты объявляет мастер (в чате и голосом браузера).",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "yudanovm6-alt"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/vote.css"
+  ],
+  "languages": [
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "languages/ru.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "flags": {
+    "hotReload": false
+  }
+}

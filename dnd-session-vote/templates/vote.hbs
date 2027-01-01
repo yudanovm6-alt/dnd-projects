@@ -1,0 +1,21 @@
+<div class="dsv-vote">
+  {{#if poll}}
+    <h2>{{poll.question}}</h2>
+    {{#if isOpen}}
+      <p class="dsv-hint">{{localize "DSV.VoteHint"}}</p>
+      <div class="dsv-options">
+        {{#each options}}
+          <button type="button" class="dsv-option{{#if selected}} selected{{/if}}" data-action="vote" data-option="{{id}}">{{label}}</button>
+        {{/each}}
+      </div>
+      {{#if myLabel}}
+        <p class="dsv-mine">{{localize "DSV.Cast"}} <b>{{myLabel}}</b></p>
+      {{/if}}
+    {{else}}
+      <p>{{localize "DSV.WaitResults"}}</p>
+    {{/if}}
+    <p class="dsv-progress">{{localize "DSV.Voted"}}: {{count}} / {{total}}</p>
+  {{else}}
+    <p>{{localize "DSV.NoPoll"}}</p>
+  {{/if}}
+</div>
