@@ -1,0 +1,44 @@
+{{#if hasPoll}}
+<section class="dsv-status">
+  <h3>{{poll.question}}</h3>
+  <p><b>{{localize "DSV.Status"}}:</b> {{statusLabel}}</p>
+  <p><b>{{localize "DSV.Voted"}}:</b> {{count}} / {{total}}</p>
+  <p class="dsv-hint">{{localize "DSV.GMHint"}}</p>
+  <div class="dsv-buttons">
+    <button type="button" data-action="closePoll" {{#unless isOpen}}disabled{{/unless}}>
+      <i class="fa-solid fa-lock"></i> {{localize "DSV.Close"}}
+    </button>
+    <button type="button" data-action="reveal" {{#if isRevealed}}disabled{{/if}}>
+      <i class="fa-solid fa-bullhorn"></i> {{localize "DSV.Reveal"}}
+    </button>
+    <button type="button" data-action="reset">
+      <i class="fa-solid fa-rotate-left"></i> {{localize "DSV.Reset"}}
+    </button>
+  </div>
+</section>
+<hr>
+{{/if}}
+
+<fieldset>
+  <legend>{{localize "DSV.NewPoll"}}</legend>
+  <div class="form-group">
+    <label>{{localize "DSV.Question"}}</label>
+    <input type="text" name="question" required>
+  </div>
+  <div class="form-group">
+    <label>{{localize "DSV.Options"}}</label>
+    <textarea name="options" rows="4" required></textarea>
+  </div>
+  <div class="form-group">
+    <label>{{localize "DSV.Target"}}</label>
+    <select name="target">
+      <option value="all">{{localize "DSV.TargetAll"}}</option>
+      {{#each players}}
+        <option value="{{id}}">{{name}}</option>
+      {{/each}}
+    </select>
+  </div>
+  <button type="submit">
+    <i class="fa-solid fa-play"></i> {{localize "DSV.Start"}}
+  </button>
+</fieldset>

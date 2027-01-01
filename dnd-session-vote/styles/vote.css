@@ -1,0 +1,77 @@
+.dsv-toggle {
+  position: fixed;
+  left: 10px;
+  bottom: 10px;
+  z-index: 100;
+  padding: 4px 10px;
+  opacity: 0.85;
+}
+
+.dsv-vote h2,
+.dsv-results h2 {
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.dsv-hint {
+  opacity: 0.7;
+  font-size: 0.9em;
+}
+
+.dsv-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.dsv-option {
+  padding: 8px;
+  font-size: 1.05em;
+}
+
+.dsv-option.selected {
+  outline: 2px solid var(--color-warm-2, #e0a040);
+  font-weight: bold;
+}
+
+.dsv-progress,
+.dsv-mine {
+  text-align: center;
+}
+
+.dsv-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+
+.dsv-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dsv-table td {
+  padding: 4px;
+}
+
+.dsv-table td.num {
+  text-align: right;
+  width: 3em;
+  font-weight: bold;
+}
+
+.dsv-table td.bar {
+  width: 45%;
+}
+
+.dsv-table .fill {
+  height: 10px;
+  background: var(--color-warm-2, #e0a040);
+  border-radius: 3px;
+}
+
+.dsv-chat h3 {
+  margin: 0 0 4px;
+}

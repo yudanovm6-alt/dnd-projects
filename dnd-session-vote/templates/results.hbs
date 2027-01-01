@@ -1,0 +1,15 @@
+<div class="dsv-results">
+  <h2>{{poll.question}}</h2>
+  <table class="dsv-table">
+    <tbody>
+      {{#each rows}}
+        <tr>
+          <td class="label">{{label}}</td>
+          <td class="num">{{count}}</td>
+          <td class="bar"><div class="fill" style="width: {{percent}}%;"></div></td>
+        </tr>
+      {{/each}}
+    </tbody>
+  </table>
+  <p class="dsv-hint">{{localize "DSV.NotVoted"}}: {{notVoted}}</p>
+</div>
